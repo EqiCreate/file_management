@@ -1,9 +1,14 @@
 # Byte-compiled / optimized / DLL files
+*.DS_Store
+*.xlsx
 __pycache__/
 *TEMP*
 test/
 *.py[codz]
 *$py.class
+
+# IDE configurations
+.vscode/
 
 # C extensions
 *.so
